@@ -1,0 +1,13 @@
+.header{
+    background-color:#fde68a;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background-color: #fed7aa;
+}
+.body :hover{
+    background-color: #78350f;
+    color: yellow;
+}
